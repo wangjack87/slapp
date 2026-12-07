@@ -34,7 +34,7 @@ if (!mapPath) {
 }
 const vocab = new Set(Object.keys(JSON.parse(readFileSync(mapPath, 'utf8'))));
 
-const files = readdirSync(contentDir).filter((f) => f.endsWith('.json'));
+const files = readdirSync(contentDir).filter((f) => f.endsWith('.json') && !f.endsWith('.placeholder.json'));
 const scenes = [];
 const signs = {};
 for (const f of files) {
