@@ -149,7 +149,7 @@ export class DemoPlayer {
   }
 
   private tick = (now: number) => {
-    const dt = (now - this.last) / 1000;
+    const dt = Math.max(0, Math.min(0.25, (now - this.last) / 1000));
     this.last = now;
     this.pos += dt * this.fps * this.speed;
     if (this.pos >= this.frames.length) {
@@ -184,7 +184,7 @@ export class DemoPlayer {
       ctx.fillText(this.message, cw / 2, ch / 2);
       return;
     }
-    const fr = this.frames[Math.min(this.frames.length - 1, Math.floor(this.pos))];
+    const fr = this.frames[Math.max(0, Math.min(this.frames.length - 1, Math.floor(this.pos)))];
     const { x0, y0, x1, y1 } = this.bbox;
     // work in "aspect-corrected" units so hands are not squashed
     const bw = (x1 - x0) * this.aspect;
@@ -216,7 +216,7 @@ export class DemoPlayer {
         ctx.stroke();
       }
     }
-    if (fr.lh) drawConnections(ctx, fr.lh, HAND_CONNECTIONS, map, { ...LEFT_STYLE, lineWidth: lw, radius: lw * 1.1 });
-    if (fr.rh) drawConnections(ctx, fr.rh, HAND_CONNECTIONS, map, { ...RIGHT_STYLE, lineWidth: lw, radius: lw * 1.1 });
+    if (fr.lh) drawConnections(ctx, fr.lh, HAND_CONNECTIONS, map, { ...LEFT_STYLE, lineWidth: lw, radius: lw * 0.75 });
+    if (fr.rh) drawConnections(ctx, fr.rh, HAND_CONNECTIONS, map, { ...RIGHT_STYLE, lineWidth: lw, radius: lw * 0.75 });
   }
 }

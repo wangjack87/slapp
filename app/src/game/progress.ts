@@ -104,10 +104,6 @@ export class Store {
     return this.p.daily.day === today() ? this.p.daily.done : 0;
   }
 
-  isUnlocked(sceneIndex: number, sceneIds: string[]): boolean {
-    return sceneIndex === 0 || this.p.completedScenes.includes(sceneIds[sceneIndex - 1]);
-  }
-
   recordAttempt(sign: string, success: boolean): void {
     const s = (this.p.signStats[sign] ??= { attempts: 0, successes: 0 });
     s.attempts++;

@@ -16,11 +16,12 @@ export class RuleRecognizer implements Recognizer {
     const target = opts.target ?? 'something';
     if (frames.length === 0) return [];
     const s = scoreActivity(frames);
+    if (s < 0) return []; // no hands seen
     return [{ sign: target, score: s }];
   }
 }
 
-/** 0..1 score: how much did it look like someone signing? */
+/** 0..1 score: how much did it look like someone signing? -1 = hands (almost) never visible. */
 export function scoreActivity(frames: Float32Array[]): number {
   let present = 0;
   let raised = 0;
@@ -54,7 +55,7 @@ export function scoreActivity(frames: Float32Array[]): number {
   }
   const n = frames.length;
   const presence = present / n;
-  if (presence < 0.15) return presence; // basically no hands
+  if (presence < 0.15) return -1;
   const raisedFrac = raised / Math.max(1, present);
   // a hand moving ~10% of the frame width in total is plenty for a lenient check;
   // a hand held still in a handshape also counts a bit (many signs are static).

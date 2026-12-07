@@ -4,3 +4,10 @@ data/raw/
 *.parquet
 __pycache__/
 .venv/
+data/processed/
+data/*.log
+*.npz
+*.npy
+ml/runs/
+ml/checkpoints/
+*.pt

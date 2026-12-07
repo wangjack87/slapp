@@ -1,7 +1,8 @@
 # Content schema — `app/src/content/scenes.json`
 
-Owned by the content agent. The app loads `scenes.json` from this folder at build time
-(if it is absent it falls back to `scenes.placeholder.json`, a tiny test file — do not edit that one).
+Owned by the content agent. The app loads ONE file from this folder at build time, in this order of preference:
+`scenes.json`, `story.json`, any other `*.json`, and finally `scenes.placeholder.json`
+(a tiny test file owned by the app agent — do not edit it).
 
 ```jsonc
 {
@@ -44,6 +45,14 @@ Owned by the content agent. The app loads `scenes.json` from this folder at buil
   ]
 }
 ```
+
+Accepted aliases (so either style works)
+- top level: optional `"title"` (story name shown on the map page).
+- step: `"line"` = `"text"`.
+- scene: `"setting"` = `"summary"`; `"intro"` (optional) is shown as an opening narration step;
+  `"unlockAfter"`: scene id that must be finished first, `null` = unlocked from the start
+  (default when omitted: the previous scene in the array).
+- sign entry: `"english"` = `"label"`; extra fields such as `"category"` are ignored.
 
 Rules
 - Keep `text` short (≤ 160 characters) — it is shown in a speech bubble.

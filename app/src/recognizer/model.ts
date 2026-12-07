@@ -36,8 +36,11 @@ async function exists(url: string): Promise<boolean> {
 }
 
 async function onnxBackend(url: string, cfg: ModelConfig): Promise<Backend> {
-  const ort = await import('onnxruntime-web');
-  ort.env.wasm.wasmPaths = CONFIG.model.ortWasmBase;
+  // 'onnxruntime-web/wasm' = CPU/WASM-only build (smallest .wasm, ~15 MB, ~4 MB gzipped).
+  const ort = await import('onnxruntime-web/wasm');
+  if (CONFIG.model.ortWasmBase) ort.env.wasm.wasmPaths = CONFIG.model.ortWasmBase;
+  // GitHub Pages is not cross-origin isolated, so SharedArrayBuffer threads are unavailable.
+  if (!self.crossOriginIsolated) ort.env.wasm.numThreads = 1;
   const session = await ort.InferenceSession.create(url, { executionProviders: ['wasm'] });
   const inputName = cfg.inputName ?? session.inputNames[0];
   const outputName = cfg.outputName ?? session.outputNames[0];

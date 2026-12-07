@@ -28,8 +28,12 @@ export const CONFIG = {
   model: {
     /** Folder (relative to the site root) holding the trained sign classifier. */
     baseUrl: `${import.meta.env.BASE_URL}model/`,
-    /** onnxruntime-web fetches its .wasm from here (keeps the static build small). */
-    ortWasmBase: 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/',
+    /**
+     * Where onnxruntime-web fetches its .wasm. null = the copy Vite bundles into dist/assets
+     * (same-origin, works offline). Set e.g. 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/'
+     * to use a CDN instead.
+     */
+    ortWasmBase: null as string | null,
   },
   demos: {
     baseUrl: `${import.meta.env.BASE_URL}demos/`,
