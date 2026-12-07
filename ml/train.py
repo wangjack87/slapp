@@ -48,6 +48,7 @@ def main():
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--threads', type=int, default=4)
     ap.add_argument('--all', action='store_true', help='train on all participants (no held-out)')
+    ap.add_argument('--init', default='', help='warm-start weights from a saved state_dict (e.g. after an interruption)')
     ap.add_argument('--out', default=os.path.join(os.path.dirname(__file__), 'runs', 'main'))
     a = ap.parse_args()
     torch.set_num_threads(a.threads)
@@ -74,6 +75,11 @@ def main():
                                         collate_fn=collate, num_workers=1) if len(va) else None
 
     model = SignModel(dim=a.dim, depth=a.depth, drop=a.drop)
+    if a.init:
+        sd = torch.load(a.init, map_location='cpu')
+        sd = {k.removeprefix('module.'): v for k, v in sd.items() if k != 'n_averaged'}
+        model.load_state_dict(sd)
+        print('warm start from', a.init, flush=True)
     print('params', sum(p.numel() for p in model.parameters()), flush=True)
     ema = torch.optim.swa_utils.AveragedModel(model, multi_avg_fn=torch.optim.swa_utils.get_ema_multi_avg_fn(0.999),
                                               use_buffers=True)
