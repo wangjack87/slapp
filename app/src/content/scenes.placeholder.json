@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "signs": {
+    "hello": { "label": "hello", "hint": "Flat hand at your forehead, then move it out — like a small salute.", "emoji": "👋" },
+    "thankyou": { "label": "thank you", "hint": "Fingertips of a flat hand at your chin, then move the hand forward and down.", "emoji": "🙏" },
+    "yes": { "label": "yes", "hint": "Make a fist and nod it up and down, like a head nodding.", "emoji": "👍" }
+  },
+  "scenes": [
+    {
+      "id": "test-hello",
+      "title": "Placeholder: Hello",
+      "emoji": "🏡",
+      "summary": "A tiny test scene (content agent will replace this).",
+      "steps": [
+        { "speaker": "Narrator", "text": "You arrive in a sunny little town." },
+        { "speaker": "Maya", "text": "A woman waves and signs HELLO.", "gloss": "HELLO", "sign": "hello", "prompt": "Say hello back!", "after": "Maya beams at you." }
+      ]
+    },
+    {
+      "id": "test-thanks",
+      "title": "Placeholder: Thanks",
+      "emoji": "☕",
+      "summary": "Second test scene.",
+      "steps": [
+        { "speaker": "Sam", "text": "Sam hands you a warm cup of cocoa.", "sign": "thankyou", "prompt": "Thank Sam!" },
+        { "speaker": "Sam", "text": "Sam asks if you like it.", "sign": "yes", "prompt": "Tell Sam yes!", "after": "Sam grins." }
+      ]
+    }
+  ]
+}

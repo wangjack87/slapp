@@ -2,7 +2,6 @@
  * Central place for every runtime URL / tunable the app uses.
  * MediaPipe wasm + models are fetched from public CDNs at runtime by the player's browser.
  */
-export const MEDIAPIPE_VERSION = '0.10.22-rc.20250304';
 
 export const CONFIG = {
   mediapipe: {

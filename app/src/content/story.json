@@ -1,0 +1,229 @@
+{
+  "title": "Biscuit & Me",
+  "scenes": [
+    {
+      "id": "moving-day",
+      "title": "Moving Day",
+      "setting": "The front steps of your new apartment building, surrounded by boxes.",
+      "intro": "You just moved in. Your arms are full of boxes when your new neighbour Maya waves from her door. She's Deaf, she's friendly, and she has clearly decided you are her new project.",
+      "unlockAfter": null,
+      "steps": [
+        { "speaker": "Maya", "line": "Maya waves both arms like she's landing a plane. Say hi back!", "gloss": "HELLO", "sign": "hello" },
+        { "speaker": "Maya", "line": "She points at your tottering box tower and raises her eyebrows: help? She grabs one before you answer.", "gloss": "THANK-YOU", "sign": "thankyou" },
+        { "speaker": "Maya", "line": "\"NEW? YOU?\" she asks, pointing at the building. You are new here.", "gloss": "YES", "sign": "yes" },
+        { "speaker": "Maya", "line": "She points to a box labelled FRAGILE and mimes juggling it. Should she juggle it?", "gloss": "NO", "sign": "no" },
+        { "speaker": "Maya", "line": "Box delivered. She heads back home with a grin. See you around!", "gloss": "BYE", "sign": "bye" }
+      ]
+    },
+    {
+      "id": "the-dog-next-door",
+      "title": "The Dog Next Door",
+      "setting": "The hallway outside your door, next morning.",
+      "intro": "Something is scratching at your door. It's Biscuit, Maya's small, round, extremely confident dog. Maya is right behind him, holding an empty leash.",
+      "unlockAfter": "moving-day",
+      "steps": [
+        { "speaker": "Maya", "line": "Maya appears, slightly out of breath. Greet her.", "gloss": "HELLO", "sign": "hello" },
+        { "speaker": "Maya", "line": "She points at the furry thing sitting on your doormat. Tell her what it is.", "gloss": "DOG", "sign": "dog" },
+        { "speaker": "Biscuit", "line": "Biscuit tilts his head. One ear flops over. Tell Maya what you think of him.", "gloss": "CUTE", "sign": "cute" },
+        { "speaker": "Maya", "line": "You'd like to pet him. Ask nicely.", "gloss": "PLEASE", "sign": "please" },
+        { "speaker": "Maya", "line": "\"GENTLE, OK?\" she signs. Agree.", "gloss": "YES", "sign": "yes" },
+        { "speaker": "Biscuit", "line": "Biscuit rolls over for belly rubs. Maya signs: he ___ you!", "gloss": "LIKE", "sign": "like" },
+        { "speaker": "Maya", "line": "She clips on the leash. Thank her for the visit.", "gloss": "THANK-YOU", "sign": "thankyou" }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Theo's Café",
+      "setting": "A tiny corner café with mismatched chairs and a menu written in chalk.",
+      "intro": "Maya drags you to her favourite café. Theo, the owner, is hearing but learning ASL, and he's very proud of it. You're his new practice partner.",
+      "unlockAfter": "the-dog-next-door",
+      "steps": [
+        { "speaker": "Theo", "line": "Theo signs a slow, careful greeting and waits proudly. Greet him back.", "gloss": "HELLO", "sign": "hello" },
+        { "speaker": "Theo", "line": "It's a warm day and you walked fast. Tell him how you feel.", "gloss": "THIRSTY", "sign": "thirsty" },
+        { "speaker": "Theo", "line": "\"Something to ...?\" He mimes holding a cup. Finish his sentence.", "gloss": "DRINK", "sign": "drink" },
+        { "speaker": "Theo", "line": "He holds up a steaming mug and an iced glass. Which do you want? The steaming one.", "gloss": "HOT", "sign": "hot" },
+        { "speaker": "Theo", "line": "\"Anything in it?\" You'd like milk.", "gloss": "MILK", "sign": "milk" },
+        { "speaker": "Theo", "line": "Your stomach growls loudly. Theo glances at the pastries. Admit it.", "gloss": "HUNGRY", "sign": "hungry" },
+        { "speaker": "Theo", "line": "He brings everything over and spills only a little. Thank him.", "gloss": "THANK-YOU", "sign": "thankyou" }
+      ]
+    },
+    {
+      "id": "the-shoe-incident",
+      "title": "The Shoe Incident",
+      "setting": "Maya's doorway. One sneaker, chewed. One dog, not sorry.",
+      "intro": "Maya is in her doorway holding up something that used to be a sneaker. Biscuit is behind her, wagging.",
+      "unlockAfter": "cafe",
+      "steps": [
+        { "speaker": "Maya", "line": "Maya's face says it all. Ask her: you're sad?", "gloss": "SAD", "sign": "sad" },
+        { "speaker": "Maya", "line": "She nods dramatically. Ask her why.", "gloss": "WHY", "sign": "why" },
+        { "speaker": "Maya", "line": "She points behind her. Who did it? Name the culprit.", "gloss": "DOG", "sign": "dog" },
+        { "speaker": "Maya", "line": "She holds up the evidence. What did he eat?", "gloss": "SHOE", "sign": "shoe" },
+        { "speaker": "Maya", "line": "Are you angry at him? Ask her.", "gloss": "MAD", "sign": "mad" },
+        { "speaker": "Biscuit", "line": "Biscuit drops the other shoe at her feet like a gift. Maya bursts out laughing. Now she is...", "gloss": "HAPPY", "sign": "happy" },
+        { "speaker": "Maya", "line": "\"Me? I'm OK,\" she signs. Repeat it back: she's fine.", "gloss": "FINE", "sign": "fine" }
+      ]
+    },
+    {
+      "id": "family-dinner",
+      "title": "Family Dinner",
+      "setting": "Maya's grandparents' kitchen. It smells amazing. Too many chairs, all full.",
+      "intro": "Maya invites you to Sunday dinner. Her Grandpa Lou is a famous joker, and her Grandma June runs the kitchen like a ship's captain.",
+      "unlockAfter": "the-shoe-incident",
+      "steps": [
+        { "speaker": "Maya", "line": "You meet the family. Say hi to everyone.", "gloss": "HELLO", "sign": "hello" },
+        { "speaker": "Maya", "line": "The man with the bow tie wiggling his eyebrows at you is her...", "gloss": "GRANDPA", "sign": "grandpa" },
+        { "speaker": "Maya", "line": "The woman holding a huge wooden spoon is her...", "gloss": "GRANDMA", "sign": "grandma" },
+        { "speaker": "Grandma June", "line": "\"Sit! Eat!\" Grandma looks you over. Are you hungry?", "gloss": "HUNGRY", "sign": "hungry" },
+        { "speaker": "Grandma June", "line": "She piles your plate high. Tell her what it looks like you're getting: a lot of...", "gloss": "FOOD", "sign": "food" },
+        { "speaker": "Grandpa Lou", "line": "Grandpa Lou sneaks Biscuit a broccoli floret. Biscuit spits it out. What does Biscuit think?", "gloss": "YUCKY", "sign": "yucky" },
+        { "speaker": "Grandma June", "line": "Your plate is empty. Grandma reaches for the pot again. Tell her you're done!", "gloss": "FINISH", "sign": "finish" },
+        { "speaker": "Grandma June", "line": "She sends you home with leftovers. Thank her.", "gloss": "THANK-YOU", "sign": "thankyou" }
+      ]
+    },
+    {
+      "id": "rainy-walk",
+      "title": "Rainy Walk",
+      "setting": "The sidewalk outside, under a sky that looks like it's thinking about something.",
+      "intro": "It's your turn to walk Biscuit. Biscuit has opinions about weather.",
+      "unlockAfter": "family-dinner",
+      "steps": [
+        { "speaker": "Maya", "line": "Maya hands you the leash and points at the door. Where are you going?", "gloss": "OUTSIDE", "sign": "outside" },
+        { "speaker": "Biscuit", "line": "Drip. Drip. DRIP. What's happening?", "gloss": "RAIN", "sign": "rain" },
+        { "speaker": "Biscuit", "line": "Biscuit plants his feet. Does he want to keep walking?", "gloss": "NO", "sign": "no" },
+        { "speaker": "Biscuit", "line": "He shakes himself off. All over you. Now you are...", "gloss": "WET", "sign": "wet" },
+        { "speaker": "Biscuit", "line": "The clouds part and something bright appears.", "gloss": "SUN", "sign": "sun" },
+        { "speaker": "Biscuit", "line": "Biscuit runs a lap around you. Now he's...", "gloss": "HAPPY", "sign": "happy" }
+      ]
+    },
+    {
+      "id": "the-store",
+      "title": "The Store",
+      "setting": "A small grocery store with very narrow aisles and a very chatty cashier.",
+      "intro": "Biscuit's food bag is empty (suspiciously). Maya is at work, so it's up to you.",
+      "unlockAfter": "rainy-walk",
+      "steps": [
+        { "speaker": "Biscuit", "line": "Biscuit nudges his empty bowl. What does he want?", "gloss": "FOOD", "sign": "food" },
+        { "speaker": "Biscuit", "line": "Off you go to the...", "gloss": "STORE", "sign": "store" },
+        { "speaker": "Cashier", "line": "Inside, you can't find the pet aisle. The cashier knows a little ASL. Ask her where.", "gloss": "WHERE", "sign": "where" },
+        { "speaker": "Cashier", "line": "She points vaguely toward 'the back'. You'll have to search. Sign: I'll find it.", "gloss": "FIND", "sign": "find" },
+        { "speaker": "Cashier", "line": "On the way, a pile of shiny red fruit catches your eye. Grab one for yourself.", "gloss": "APPLE", "sign": "apple" },
+        { "speaker": "Cashier", "line": "\"Anything else?\" Nope, that's all.", "gloss": "NO", "sign": "no" },
+        { "speaker": "Cashier", "line": "She hands you the bags. Thank her.", "gloss": "THANK-YOU", "sign": "thankyou" }
+      ]
+    },
+    {
+      "id": "lost-biscuit",
+      "title": "Where's Biscuit?",
+      "setting": "The building's backyard. The gate is open. Uh-oh.",
+      "intro": "You come home with dog food. The gate is open. Biscuit is gone. Maya is going to be home in ten minutes.",
+      "unlockAfter": "the-store",
+      "steps": [
+        { "speaker": "You", "line": "The leash is lying in the grass. Where is he?!", "gloss": "WHERE", "sign": "where" },
+        { "speaker": "You", "line": "Stay calm. Start searching. Sign: look.", "gloss": "LOOK", "sign": "look" },
+        { "speaker": "Theo", "line": "Theo runs over from the café. \"Is he out on the street?\" Maybe. Sign: outside.", "gloss": "OUTSIDE", "sign": "outside" },
+        { "speaker": "Theo", "line": "Theo spots something wiggling in a bush. Tell him you see it too.", "gloss": "SEE", "sign": "see" },
+        { "speaker": "Theo", "line": "Point to the bush for him.", "gloss": "THERE", "sign": "there" },
+        { "speaker": "Theo", "line": "It's Biscuit, covered in leaves, holding a sock. You...", "gloss": "FIND", "sign": "find" },
+        { "speaker": "Maya", "line": "Maya walks up just as you carry him home. Nobody tells her. Everyone is...", "gloss": "HAPPY", "sign": "happy" }
+      ]
+    },
+    {
+      "id": "lazy-sunday",
+      "title": "Lazy Sunday",
+      "setting": "Your couch. Biscuit has claimed most of it.",
+      "intro": "Maya asks you to dog-sit for the afternoon. Neither you nor Biscuit plans to do anything.",
+      "unlockAfter": "lost-biscuit",
+      "steps": [
+        { "speaker": "Maya", "line": "Maya drops Biscuit off. Where will you two be all day?", "gloss": "HOME", "sign": "home" },
+        { "speaker": "Maya", "line": "She sees the remote in your hand. What's the plan?", "gloss": "TV", "sign": "TV" },
+        { "speaker": "Maya", "line": "\"Biscuit loves cooking shows,\" she signs. Does he?", "gloss": "YES", "sign": "yes" },
+        { "speaker": "Biscuit", "line": "Two episodes in, Biscuit's eyes start to droop. He's...", "gloss": "SLEEPY", "sign": "sleepy" },
+        { "speaker": "Biscuit", "line": "Honestly, you are too. Time for a...", "gloss": "NAP", "sign": "nap" },
+        { "speaker": "Maya", "line": "Maya comes back to find you both snoring. Did he behave? She asks if you liked dog-sitting.", "gloss": "LIKE", "sign": "like" }
+      ]
+    },
+    {
+      "id": "plans-for-tomorrow",
+      "title": "Plans for Tomorrow",
+      "setting": "The front steps again, at sunset. Same steps, fewer boxes.",
+      "intro": "Maya has an idea: a housewarming party for you. Tomorrow. She has already invited everyone.",
+      "unlockAfter": "lazy-sunday",
+      "steps": [
+        { "speaker": "Maya", "line": "\"Party!\" When? She points ahead.", "gloss": "TOMORROW", "sign": "tomorrow" },
+        { "speaker": "Maya", "line": "You need supplies. When should you shop? Early.", "gloss": "MORNING", "sign": "morning" },
+        { "speaker": "Maya", "line": "Where will you buy snacks?", "gloss": "STORE", "sign": "store" },
+        { "speaker": "Maya", "line": "\"Together?\" she asks. Yes, let's...", "gloss": "GO", "sign": "go" },
+        { "speaker": "Maya", "line": "She taps her wrist. What does she want to know?", "gloss": "TIME", "sign": "time" },
+        { "speaker": "Maya", "line": "You'll sort out the details afterwards. Sign: later.", "gloss": "LATER", "sign": "later" },
+        { "speaker": "Maya", "line": "She heads in for the night. Say goodbye.", "gloss": "BYE", "sign": "bye" }
+      ]
+    },
+    {
+      "id": "housewarming",
+      "title": "The Housewarming",
+      "setting": "Your apartment, finally unpacked, full of people, snacks and one dog.",
+      "intro": "Everyone came: Maya, Theo, Grandpa Lou, Grandma June, the cashier, and Biscuit in a tiny party hat.",
+      "unlockAfter": "plans-for-tomorrow",
+      "steps": [
+        { "speaker": "Maya", "line": "The door opens and everyone piles in. Welcome them!", "gloss": "HELLO", "sign": "hello" },
+        { "speaker": "Grandpa Lou", "line": "Grandpa Lou hands you a lumpy wrapped box. It's a...", "gloss": "GIFT", "sign": "gift" },
+        { "speaker": "Grandpa Lou", "line": "\"Go on!\" What should you do with it?", "gloss": "OPEN", "sign": "open" },
+        { "speaker": "Grandpa Lou", "line": "It's a brand-new pair of sneakers for Maya, to replace the chewed ones. She signs to you: say it for me!", "gloss": "THANK-YOU", "sign": "thankyou" },
+        { "speaker": "Theo", "line": "Theo turns the music up so everyone can feel the bass through the floor. Time to...", "gloss": "DANCE", "sign": "dance" },
+        { "speaker": "Biscuit", "line": "Biscuit dances too, on his hind legs, briefly. How's everyone feeling?", "gloss": "HAPPY", "sign": "happy" },
+        { "speaker": "Maya", "line": "Late at night, the last guests leave. Maya signs: \"Welcome home, neighbour.\" Tell her you like it here.", "gloss": "LIKE", "sign": "like" },
+        { "speaker": "Maya", "line": "One last wave from the hallway.", "gloss": "BYE", "sign": "bye" }
+      ]
+    }
+  ],
+  "signs": {
+    "hello": { "english": "hello", "hint": "Flat hand (B handshape), fingertips touch the side of your forehead, then move outward and away, like a small salute.", "category": "greetings" },
+    "yes": { "english": "yes", "hint": "Make a fist (S handshape) and nod it up and down from the wrist, like a head nodding.", "category": "basics" },
+    "no": { "english": "no", "hint": "Extend index and middle fingers next to your thumb, then snap them closed onto the thumb (often twice).", "category": "basics" },
+    "thankyou": { "english": "thank you", "hint": "Flat hand, fingertips touch your chin/lips, then move the hand forward and slightly down toward the person.", "category": "greetings" },
+    "bye": { "english": "bye", "hint": "Open hand, palm facing out at shoulder height; bend the fingers down and up together a few times (a wave).", "category": "greetings" },
+    "please": { "english": "please", "hint": "Flat hand, palm on the center of your chest; rub it in a small circle.", "category": "basics" },
+    "dog": { "english": "dog", "hint": "Pat the side of your thigh with a flat hand, then snap your fingers (the snap alone is also common).", "category": "animals" },
+    "cute": { "english": "cute", "hint": "Index and middle fingers together (U handshape), thumb out; brush the fingertips down your chin, bending the fingers as they pass.", "category": "describing" },
+    "like": { "english": "like", "hint": "Open hand with thumb and middle finger extended, touching your chest; pull the hand forward while closing thumb and middle finger together.", "category": "feelings" },
+    "thirsty": { "english": "thirsty", "hint": "Index finger touches the top of your throat and traces straight down it.", "category": "food" },
+    "drink": { "english": "drink", "hint": "Curved C handshape as if holding a cup; tip it toward your mouth.", "category": "food" },
+    "hot": { "english": "hot", "hint": "Clawed hand in front of the mouth, palm in; twist the wrist and pull the hand away and down quickly, as if removing something hot.", "category": "describing" },
+    "milk": { "english": "milk", "hint": "Hold a loose fist in front of you and squeeze it closed and open a couple of times (like milking a cow).", "category": "food" },
+    "hungry": { "english": "hungry", "hint": "C handshape, palm toward you, at the top of the chest; move it down once toward the stomach.", "category": "food" },
+    "sad": { "english": "sad", "hint": "Both open hands in front of your face, palms in, fingers spread; draw them down a few inches. Let your face look sad too.", "category": "feelings" },
+    "why": { "english": "why", "hint": "Fingertips touch the side of your forehead, then pull away forward as the hand changes to a Y handshape (thumb and pinky out). Furrow your brows: it's a question.", "category": "questions" },
+    "shoe": { "english": "shoe", "hint": "Two fists (S handshape), palms down; tap the thumb sides together twice.", "category": "things" },
+    "mad": { "english": "mad", "hint": "Clawed open hand in front of your face, palm in; pull it slightly toward you while tensing the fingers. Angry face.", "category": "feelings" },
+    "happy": { "english": "happy", "hint": "Flat hand, palm on your chest; brush upward and outward in repeated small circles. Smile.", "category": "feelings" },
+    "fine": { "english": "fine / I'm OK", "hint": "Open hand (5 handshape), fingers spread; tap the tip of the thumb against the center of your chest.", "category": "feelings" },
+    "grandpa": { "english": "grandpa", "hint": "Open hand (5 handshape), thumb touching your forehead (the DAD sign), then move the hand forward in two small hops/arcs.", "category": "family" },
+    "grandma": { "english": "grandma", "hint": "Open hand (5 handshape), thumb touching your chin (the MOM sign), then move the hand forward in two small hops/arcs.", "category": "family" },
+    "food": { "english": "food / eat", "hint": "Fingertips together with the thumb (flat O handshape); tap them to your lips a couple of times. In ASL this is also the sign for EAT.", "category": "food" },
+    "yucky": { "english": "yucky", "hint": "TODO (verify form): commonly signed with the hand near the nose/mouth flicking the fingers out away from the face, with a disgusted expression. The exact variant in the dataset is unconfirmed.", "category": "describing" },
+    "finish": { "english": "finished / done", "hint": "Both open hands (5 handshape) in front of you, palms toward you; twist both wrists outward quickly so palms face out.", "category": "basics" },
+    "outside": { "english": "outside", "hint": "Non-dominant hand forms a loose C; the dominant hand starts inside it as an open hand and pulls out and up, closing into a flat O.", "category": "places" },
+    "rain": { "english": "rain", "hint": "Both hands open, fingers slightly bent, palms down at head height; move them down twice with a small bounce (like falling drops).", "category": "weather" },
+    "wet": { "english": "wet", "hint": "Both hands open, palms up, in front of you; close the fingers onto the thumbs a couple of times, as if feeling something damp. (Some signers start with the dominant hand at the chin.)", "category": "weather" },
+    "sun": { "english": "sun", "hint": "Index finger draws a small circle in the air above your head (one common form; another is a C hand above the head that opens downward like rays).", "category": "weather" },
+    "store": { "english": "store", "hint": "Both hands in flat O shape, fingertips pointing down; swing them forward and back twice from the wrists.", "category": "places" },
+    "where": { "english": "where", "hint": "Index finger pointing up, palm out; shake it side to side a few times. Furrow your brows: it's a question.", "category": "questions" },
+    "find": { "english": "find", "hint": "Open hand, palm down; pinch thumb and index finger together (F handshape) and lift the hand up, as if picking something out.", "category": "actions" },
+    "apple": { "english": "apple", "hint": "Bent index finger (X handshape); press the knuckle into your cheek and twist it back and forth.", "category": "food" },
+    "look": { "english": "look", "hint": "V handshape (index and middle fingers) near your eyes, then point the fingertips outward toward what you're looking at.", "category": "actions" },
+    "see": { "english": "see", "hint": "V handshape with fingertips near your eyes, palm in; move it straight forward away from the eyes. (Very similar to LOOK; SEE starts touching near the eyes and moves forward.)", "category": "actions" },
+    "there": { "english": "there", "hint": "Point the index finger toward the place you mean, with a small forward push.", "category": "places" },
+    "home": { "english": "home", "hint": "Fingertips together (flat O handshape); touch them to the cheek near the mouth, then higher on the cheek near the ear.", "category": "places" },
+    "TV": { "english": "TV", "hint": "Fingerspell T-V: T (thumb tucked between index and middle finger), then V.", "category": "things" },
+    "sleepy": { "english": "sleepy", "hint": "Open hand in front of your face, palm in; lower it slightly while the fingers droop/bend down, like heavy eyelids. Droopy eyes help.", "category": "feelings" },
+    "nap": { "english": "nap", "hint": "TODO (verify form): likely the SLEEP sign (open hand in front of the face draws down and closes into a flat O as the eyes close). The exact variant in the dataset is unconfirmed.", "category": "actions" },
+    "tomorrow": { "english": "tomorrow", "hint": "Thumb-up fist (A handshape) with the thumb touching your cheek near the jaw; arc it forward away from the face.", "category": "time" },
+    "morning": { "english": "morning", "hint": "Non-dominant arm held horizontally across the body; dominant flat hand rests in the crook of that elbow, palm up, and rises up like the sun.", "category": "time" },
+    "go": { "english": "go", "hint": "Both index fingers pointing up near you; flick them forward and down so they point away.", "category": "actions" },
+    "time": { "english": "time / what time?", "hint": "Tap your bent index finger on the back of the opposite wrist (where a watch would be).", "category": "time" },
+    "later": { "english": "later", "hint": "L handshape with the thumb resting on the palm of the other flat hand; rotate the index finger forward and down (pivoting on the thumb).", "category": "time" },
+    "gift": { "english": "gift", "hint": "Both hands in X handshape (bent index fingers), palms facing each other; move them forward together in an arc, as if presenting something.", "category": "things" },
+    "open": { "english": "open", "hint": "Both flat hands side by side, palms down and touching; open them apart by turning palms up/outward (like opening a lid or box). TODO: dataset may use OPEN-DOOR or OPEN-WINDOW variant.", "category": "actions" },
+    "dance": { "english": "dance", "hint": "Non-dominant flat hand palm up; dominant V handshape, fingers pointing down, swings side to side above the palm like little legs dancing.", "category": "actions" }
+  }
+}
