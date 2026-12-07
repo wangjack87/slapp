@@ -1,0 +1,13 @@
+{
+ "format": "onnx",
+ "modelFile": "model.onnx",
+ "labelsFile": "sign_to_prediction_index_map.json",
+ "inputName": "inputs",
+ "outputName": "outputs",
+ "batchDim": false,
+ "maxFrames": null,
+ "fixedFrames": null,
+ "nanValue": null,
+ "outputIsProbabilities": false,
+ "trimNoHandFrames": true
+}

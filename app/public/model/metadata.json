@@ -1,0 +1,42 @@
+{
+ "name": "slapp ASL isolated-sign classifier",
+ "dataset": "Google - Isolated Sign Language Recognition (Kaggle asl-signs), CC BY 4.0",
+ "input": {
+  "name": "inputs",
+  "dtype": "float32",
+  "shape": [
+   "frames",
+   543,
+   3
+  ],
+  "layout": "Kaggle asl-signs: face 0-467, left_hand 468-488, pose 489-521, right_hand 522-542; (x,y,z) normalized image coords of the un-mirrored frame; NaN = not detected",
+  "frames": "any T >= 1; resampled in-graph to at most 64 frames",
+  "used_landmarks": "x,y of 40 lips + 17 face + both hands + pose 0-24 (z ignored)",
+  "recommended": "trim leading/trailing frames without hands (app default)"
+ },
+ "output": {
+  "name": "outputs",
+  "shape": [
+   250
+  ],
+  "type": "logits",
+  "labels": "sign_to_prediction_index_map.json"
+ },
+ "architecture": "features (positions, motion, per-hand shape) -> 3x[2 depthwise-conv blocks + transformer block], dim 192, masked mean pool, linear",
+ "params": 2037562,
+ "weights": "int8 (dynamic quantization of MatMul/Gemm)",
+ "size_bytes": 2344013,
+ "opset": 17,
+ "validation": {
+  "split": "participant-grouped: held-out participants [16069, 37055, 62590] (14059 sequences), never trained on",
+  "pytorch_full_heldout": {
+   "top1": 0.7515,
+   "top3": 0.8807,
+   "epoch": 17
+  },
+  "exported_model_on_3000_heldout_samples": {
+   "top1": 0.7573,
+   "top3": 0.883
+  }
+ }
+}
