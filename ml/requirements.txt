@@ -1,0 +1,8 @@
+# CPU is enough. torch from PyPI (any recent 2.x; tested 2.15). onnxscript not needed (legacy exporter).
+torch>=2.4
+numpy
+pandas
+pyarrow
+onnx
+onnxruntime
+matplotlib  # optional, only for eyeballing demos

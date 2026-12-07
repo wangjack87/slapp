@@ -110,6 +110,8 @@ def main():
         if va_dl is not None:
             m, _, _ = evaluate(ema.module, va_dl)
             rec.update({f'val_{k}': v for k, v in m.items()})
+            m, _, _ = evaluate(model, va_dl)
+            rec.update({f'val_raw_{k}': v for k, v in m.items()})
         hist.append(rec)
         print(json.dumps(rec), flush=True)
         json.dump(hist, open(os.path.join(a.out, 'history.json'), 'w'), indent=1)

@@ -1,0 +1,2502 @@
+{
+ "TV": {
+  "sequence_id": 2541858578,
+  "participant_id": 53618,
+  "frames": 24,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 32,
+  "model_prob": null,
+  "bytes": 21361
+ },
+ "after": {
+  "sequence_id": 434004046,
+  "participant_id": 32319,
+  "frames": 17,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 14857
+ },
+ "airplane": {
+  "sequence_id": 2699293549,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 38,
+  "model_prob": null,
+  "bytes": 25775
+ },
+ "all": {
+  "sequence_id": 2706810207,
+  "participant_id": 16069,
+  "frames": 20,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 17510
+ },
+ "alligator": {
+  "sequence_id": 109573934,
+  "participant_id": 62590,
+  "frames": 25,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 22266
+ },
+ "animal": {
+  "sequence_id": 2079776537,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 23365
+ },
+ "another": {
+  "sequence_id": 1360114605,
+  "participant_id": 26734,
+  "frames": 15,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 13403
+ },
+ "any": {
+  "sequence_id": 4008004353,
+  "participant_id": 53618,
+  "frames": 20,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 17855
+ },
+ "apple": {
+  "sequence_id": 3041821931,
+  "participant_id": 26734,
+  "frames": 33,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 29241
+ },
+ "arm": {
+  "sequence_id": 2169867170,
+  "participant_id": 62590,
+  "frames": 24,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 21352
+ },
+ "aunt": {
+  "sequence_id": 3415002369,
+  "participant_id": 22343,
+  "frames": 19,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 33,
+  "model_prob": null,
+  "bytes": 16950
+ },
+ "awake": {
+  "sequence_id": 1891749062,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 36,
+  "model_prob": null,
+  "bytes": 23972
+ },
+ "backyard": {
+  "sequence_id": 2836224439,
+  "participant_id": 25571,
+  "frames": 5,
+  "class_median_frames": 30.5,
+  "two_handed": false,
+  "candidates": 96,
+  "model_prob": null,
+  "bytes": 4575
+ },
+ "bad": {
+  "sequence_id": 3235638125,
+  "participant_id": 36257,
+  "frames": 12,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 10710
+ },
+ "balloon": {
+  "sequence_id": 1141550758,
+  "participant_id": 53618,
+  "frames": 19,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 16977
+ },
+ "bath": {
+  "sequence_id": 2112000140,
+  "participant_id": 18796,
+  "frames": 18,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 15743
+ },
+ "because": {
+  "sequence_id": 3571400549,
+  "participant_id": 26734,
+  "frames": 23,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 25,
+  "model_prob": null,
+  "bytes": 20255
+ },
+ "bed": {
+  "sequence_id": 2922083511,
+  "participant_id": 2044,
+  "frames": 18,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 15975
+ },
+ "bedroom": {
+  "sequence_id": 2434769413,
+  "participant_id": 29302,
+  "frames": 18,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 16016
+ },
+ "bee": {
+  "sequence_id": 2703313096,
+  "participant_id": 37055,
+  "frames": 19,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 16589
+ },
+ "before": {
+  "sequence_id": 1463802152,
+  "participant_id": 53618,
+  "frames": 20,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 17852
+ },
+ "beside": {
+  "sequence_id": 755422751,
+  "participant_id": 32319,
+  "frames": 11,
+  "class_median_frames": 13.0,
+  "two_handed": false,
+  "candidates": 7,
+  "model_prob": null,
+  "bytes": 9465
+ },
+ "better": {
+  "sequence_id": 511187927,
+  "participant_id": 37055,
+  "frames": 21,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 18710
+ },
+ "bird": {
+  "sequence_id": 1956561489,
+  "participant_id": 26734,
+  "frames": 32,
+  "class_median_frames": 25.5,
+  "two_handed": false,
+  "candidates": 38,
+  "model_prob": null,
+  "bytes": 28424
+ },
+ "black": {
+  "sequence_id": 3791621220,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 25,
+  "model_prob": null,
+  "bytes": 23952
+ },
+ "blow": {
+  "sequence_id": 1943194294,
+  "participant_id": 28656,
+  "frames": 13,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 11644
+ },
+ "blue": {
+  "sequence_id": 2885091470,
+  "participant_id": 16069,
+  "frames": 19,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 16643
+ },
+ "boat": {
+  "sequence_id": 2848401382,
+  "participant_id": 28656,
+  "frames": 21,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 18707
+ },
+ "book": {
+  "sequence_id": 3536166673,
+  "participant_id": 32319,
+  "frames": 20,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 17964
+ },
+ "boy": {
+  "sequence_id": 2628964204,
+  "participant_id": 30680,
+  "frames": 17,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 44,
+  "model_prob": null,
+  "bytes": 15116
+ },
+ "brother": {
+  "sequence_id": 1329431436,
+  "participant_id": 36257,
+  "frames": 24,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 21478
+ },
+ "brown": {
+  "sequence_id": 1086844353,
+  "participant_id": 27610,
+  "frames": 24,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 57,
+  "model_prob": null,
+  "bytes": 21359
+ },
+ "bug": {
+  "sequence_id": 3711590975,
+  "participant_id": 62590,
+  "frames": 15,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 56,
+  "model_prob": null,
+  "bytes": 13417
+ },
+ "bye": {
+  "sequence_id": 1580651652,
+  "participant_id": 26734,
+  "frames": 31,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 30,
+  "model_prob": null,
+  "bytes": 27557
+ },
+ "callonphone": {
+  "sequence_id": 3084365439,
+  "participant_id": 37055,
+  "frames": 19,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 16620
+ },
+ "can": {
+  "sequence_id": 3573780365,
+  "participant_id": 32319,
+  "frames": 18,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 16089
+ },
+ "car": {
+  "sequence_id": 201827342,
+  "participant_id": 62590,
+  "frames": 26,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 22805
+ },
+ "carrot": {
+  "sequence_id": 746297232,
+  "participant_id": 26734,
+  "frames": 19,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 42,
+  "model_prob": null,
+  "bytes": 16970
+ },
+ "cat": {
+  "sequence_id": 2189147592,
+  "participant_id": 61333,
+  "frames": 30,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 26601
+ },
+ "cereal": {
+  "sequence_id": 2277651920,
+  "participant_id": 26734,
+  "frames": 30,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 26630
+ },
+ "chair": {
+  "sequence_id": 2030118151,
+  "participant_id": 62590,
+  "frames": 21,
+  "class_median_frames": 19.5,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 18676
+ },
+ "cheek": {
+  "sequence_id": 4085172884,
+  "participant_id": 26734,
+  "frames": 32,
+  "class_median_frames": 29.0,
+  "two_handed": false,
+  "candidates": 36,
+  "model_prob": null,
+  "bytes": 28334
+ },
+ "child": {
+  "sequence_id": 4222632774,
+  "participant_id": 2044,
+  "frames": 14,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 12543
+ },
+ "chin": {
+  "sequence_id": 2289327229,
+  "participant_id": 2044,
+  "frames": 21,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 32,
+  "model_prob": null,
+  "bytes": 18406
+ },
+ "chocolate": {
+  "sequence_id": 2461085600,
+  "participant_id": 62590,
+  "frames": 25,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 21929
+ },
+ "clean": {
+  "sequence_id": 1820444772,
+  "participant_id": 62590,
+  "frames": 24,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 21302
+ },
+ "close": {
+  "sequence_id": 99490521,
+  "participant_id": 62590,
+  "frames": 15,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 13434
+ },
+ "closet": {
+  "sequence_id": 657284367,
+  "participant_id": 37055,
+  "frames": 28,
+  "class_median_frames": 30.0,
+  "two_handed": false,
+  "candidates": 21,
+  "model_prob": null,
+  "bytes": 24488
+ },
+ "cloud": {
+  "sequence_id": 2567142837,
+  "participant_id": 26734,
+  "frames": 25,
+  "class_median_frames": 27.5,
+  "two_handed": false,
+  "candidates": 28,
+  "model_prob": null,
+  "bytes": 22236
+ },
+ "clown": {
+  "sequence_id": 3839816859,
+  "participant_id": 26734,
+  "frames": 22,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 37,
+  "model_prob": null,
+  "bytes": 19446
+ },
+ "cow": {
+  "sequence_id": 1207028868,
+  "participant_id": 26734,
+  "frames": 22,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 54,
+  "model_prob": null,
+  "bytes": 19586
+ },
+ "cowboy": {
+  "sequence_id": 3044262799,
+  "participant_id": 26734,
+  "frames": 36,
+  "class_median_frames": 30.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 31514
+ },
+ "cry": {
+  "sequence_id": 1067413610,
+  "participant_id": 61333,
+  "frames": 35,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 30918
+ },
+ "cut": {
+  "sequence_id": 1034891803,
+  "participant_id": 2044,
+  "frames": 13,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 11651
+ },
+ "cute": {
+  "sequence_id": 1175444924,
+  "participant_id": 26734,
+  "frames": 28,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 33,
+  "model_prob": null,
+  "bytes": 24540
+ },
+ "dad": {
+  "sequence_id": 2962120867,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 48,
+  "model_prob": null,
+  "bytes": 23894
+ },
+ "dance": {
+  "sequence_id": 3640470832,
+  "participant_id": 36257,
+  "frames": 16,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 38,
+  "model_prob": null,
+  "bytes": 13355
+ },
+ "dirty": {
+  "sequence_id": 562240696,
+  "participant_id": 62590,
+  "frames": 21,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 29,
+  "model_prob": null,
+  "bytes": 18643
+ },
+ "dog": {
+  "sequence_id": 3463587445,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 17821
+ },
+ "doll": {
+  "sequence_id": 3729181235,
+  "participant_id": 37055,
+  "frames": 19,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 40,
+  "model_prob": null,
+  "bytes": 16893
+ },
+ "donkey": {
+  "sequence_id": 1048634291,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 62,
+  "model_prob": null,
+  "bytes": 25712
+ },
+ "down": {
+  "sequence_id": 3774259151,
+  "participant_id": 53618,
+  "frames": 11,
+  "class_median_frames": 12.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 9901
+ },
+ "drawer": {
+  "sequence_id": 2886340677,
+  "participant_id": 62590,
+  "frames": 21,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 18768
+ },
+ "drink": {
+  "sequence_id": 1949288388,
+  "participant_id": 26734,
+  "frames": 20,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 54,
+  "model_prob": null,
+  "bytes": 17706
+ },
+ "drop": {
+  "sequence_id": 1743091947,
+  "participant_id": 26734,
+  "frames": 9,
+  "class_median_frames": 12.5,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 8131
+ },
+ "dry": {
+  "sequence_id": 1000862366,
+  "participant_id": 28656,
+  "frames": 23,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 20428
+ },
+ "dryer": {
+  "sequence_id": 2854256707,
+  "participant_id": 37055,
+  "frames": 28,
+  "class_median_frames": 28.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 24544
+ },
+ "duck": {
+  "sequence_id": 2435384111,
+  "participant_id": 2044,
+  "frames": 21,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 50,
+  "model_prob": null,
+  "bytes": 18695
+ },
+ "ear": {
+  "sequence_id": 3229902613,
+  "participant_id": 2044,
+  "frames": 20,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 36,
+  "model_prob": null,
+  "bytes": 17761
+ },
+ "elephant": {
+  "sequence_id": 2365921499,
+  "participant_id": 29302,
+  "frames": 20,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 17718
+ },
+ "empty": {
+  "sequence_id": 3972825982,
+  "participant_id": 53618,
+  "frames": 13,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 11323
+ },
+ "every": {
+  "sequence_id": 4127670118,
+  "participant_id": 22343,
+  "frames": 17,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 21,
+  "model_prob": null,
+  "bytes": 15221
+ },
+ "eye": {
+  "sequence_id": 3127189,
+  "participant_id": 2044,
+  "frames": 22,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 34,
+  "model_prob": null,
+  "bytes": 19387
+ },
+ "face": {
+  "sequence_id": 3369883167,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 25295
+ },
+ "fall": {
+  "sequence_id": 1580305883,
+  "participant_id": 26734,
+  "frames": 12,
+  "class_median_frames": 14.5,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 10798
+ },
+ "farm": {
+  "sequence_id": 3410929276,
+  "participant_id": 26734,
+  "frames": 26,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 23101
+ },
+ "fast": {
+  "sequence_id": 2369659909,
+  "participant_id": 26734,
+  "frames": 15,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 13421
+ },
+ "feet": {
+  "sequence_id": 739386341,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 28.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 17814
+ },
+ "find": {
+  "sequence_id": 1059475134,
+  "participant_id": 4718,
+  "frames": 13,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 48,
+  "model_prob": null,
+  "bytes": 11639
+ },
+ "fine": {
+  "sequence_id": 815307983,
+  "participant_id": 2044,
+  "frames": 16,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 14225
+ },
+ "finger": {
+  "sequence_id": 4046129680,
+  "participant_id": 26734,
+  "frames": 35,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 25,
+  "model_prob": null,
+  "bytes": 31104
+ },
+ "finish": {
+  "sequence_id": 722661898,
+  "participant_id": 62590,
+  "frames": 23,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 20126
+ },
+ "fireman": {
+  "sequence_id": 1991878126,
+  "participant_id": 26734,
+  "frames": 31,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 61,
+  "model_prob": null,
+  "bytes": 27602
+ },
+ "first": {
+  "sequence_id": 1177030066,
+  "participant_id": 2044,
+  "frames": 17,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 34,
+  "model_prob": null,
+  "bytes": 15162
+ },
+ "fish": {
+  "sequence_id": 3140890525,
+  "participant_id": 53618,
+  "frames": 17,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 15193
+ },
+ "flag": {
+  "sequence_id": 2966550420,
+  "participant_id": 26734,
+  "frames": 24,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 21287
+ },
+ "flower": {
+  "sequence_id": 3763912074,
+  "participant_id": 37055,
+  "frames": 21,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 28,
+  "model_prob": null,
+  "bytes": 18655
+ },
+ "food": {
+  "sequence_id": 4232116234,
+  "participant_id": 26734,
+  "frames": 19,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 30,
+  "model_prob": null,
+  "bytes": 16891
+ },
+ "for": {
+  "sequence_id": 3146788054,
+  "participant_id": 26734,
+  "frames": 23,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 20479
+ },
+ "frenchfries": {
+  "sequence_id": 2926066002,
+  "participant_id": 62590,
+  "frames": 19,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 16976
+ },
+ "frog": {
+  "sequence_id": 4280327312,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 34,
+  "model_prob": null,
+  "bytes": 17810
+ },
+ "garbage": {
+  "sequence_id": 3804486611,
+  "participant_id": 30680,
+  "frames": 29,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 25756
+ },
+ "gift": {
+  "sequence_id": 3763545369,
+  "participant_id": 28656,
+  "frames": 19,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 16939
+ },
+ "giraffe": {
+  "sequence_id": 1091601725,
+  "participant_id": 29302,
+  "frames": 17,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 15176
+ },
+ "girl": {
+  "sequence_id": 605855142,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 18.5,
+  "two_handed": false,
+  "candidates": 20,
+  "model_prob": null,
+  "bytes": 17851
+ },
+ "give": {
+  "sequence_id": 2918786337,
+  "participant_id": 29302,
+  "frames": 17,
+  "class_median_frames": 15.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 15142
+ },
+ "glasswindow": {
+  "sequence_id": 1901276068,
+  "participant_id": 26734,
+  "frames": 24,
+  "class_median_frames": 29.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 21300
+ },
+ "go": {
+  "sequence_id": 1139417316,
+  "participant_id": 26734,
+  "frames": 20,
+  "class_median_frames": 15.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 17857
+ },
+ "goose": {
+  "sequence_id": 1233702407,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 28.0,
+  "two_handed": false,
+  "candidates": 39,
+  "model_prob": null,
+  "bytes": 24018
+ },
+ "grandma": {
+  "sequence_id": 2945981160,
+  "participant_id": 26734,
+  "frames": 16,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 14295
+ },
+ "grandpa": {
+  "sequence_id": 540437899,
+  "participant_id": 26734,
+  "frames": 18,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 16032
+ },
+ "grass": {
+  "sequence_id": 2021711740,
+  "participant_id": 26734,
+  "frames": 26,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 21,
+  "model_prob": null,
+  "bytes": 23078
+ },
+ "green": {
+  "sequence_id": 3412622141,
+  "participant_id": 25571,
+  "frames": 17,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 30,
+  "model_prob": null,
+  "bytes": 15217
+ },
+ "gum": {
+  "sequence_id": 2009753168,
+  "participant_id": 2044,
+  "frames": 21,
+  "class_median_frames": 28.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 18627
+ },
+ "hair": {
+  "sequence_id": 2811248332,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 35,
+  "model_prob": null,
+  "bytes": 16052
+ },
+ "happy": {
+  "sequence_id": 883279923,
+  "participant_id": 37779,
+  "frames": 17,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 15187
+ },
+ "hat": {
+  "sequence_id": 4240434582,
+  "participant_id": 61333,
+  "frames": 23,
+  "class_median_frames": 19.5,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 20499
+ },
+ "hate": {
+  "sequence_id": 1249738612,
+  "participant_id": 2044,
+  "frames": 17,
+  "class_median_frames": 15.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 15172
+ },
+ "have": {
+  "sequence_id": 3140083167,
+  "participant_id": 2044,
+  "frames": 13,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 21,
+  "model_prob": null,
+  "bytes": 11502
+ },
+ "haveto": {
+  "sequence_id": 3211024434,
+  "participant_id": 28656,
+  "frames": 12,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 10741
+ },
+ "head": {
+  "sequence_id": 1937914842,
+  "participant_id": 36257,
+  "frames": 17,
+  "class_median_frames": 21.5,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 15044
+ },
+ "hear": {
+  "sequence_id": 3099274554,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 59,
+  "model_prob": null,
+  "bytes": 23950
+ },
+ "helicopter": {
+  "sequence_id": 2163786942,
+  "participant_id": 53618,
+  "frames": 23,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 20501
+ },
+ "hello": {
+  "sequence_id": 3775973300,
+  "participant_id": 26734,
+  "frames": 24,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 21401
+ },
+ "hen": {
+  "sequence_id": 436485911,
+  "participant_id": 37055,
+  "frames": 25,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 25,
+  "model_prob": null,
+  "bytes": 22248
+ },
+ "hesheit": {
+  "sequence_id": 262131720,
+  "participant_id": 62590,
+  "frames": 17,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 30,
+  "model_prob": null,
+  "bytes": 15173
+ },
+ "hide": {
+  "sequence_id": 3707163191,
+  "participant_id": 4718,
+  "frames": 14,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 12226
+ },
+ "high": {
+  "sequence_id": 1726335889,
+  "participant_id": 37055,
+  "frames": 15,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 13424
+ },
+ "home": {
+  "sequence_id": 4165493616,
+  "participant_id": 2044,
+  "frames": 18,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 31,
+  "model_prob": null,
+  "bytes": 15975
+ },
+ "horse": {
+  "sequence_id": 2802100559,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 52,
+  "model_prob": null,
+  "bytes": 25816
+ },
+ "hot": {
+  "sequence_id": 92020871,
+  "participant_id": 32319,
+  "frames": 16,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 14340
+ },
+ "hungry": {
+  "sequence_id": 2406034744,
+  "participant_id": 62590,
+  "frames": 14,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 12412
+ },
+ "icecream": {
+  "sequence_id": 1243259137,
+  "participant_id": 37055,
+  "frames": 22,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 37,
+  "model_prob": null,
+  "bytes": 19611
+ },
+ "if": {
+  "sequence_id": 1047094338,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 15936
+ },
+ "into": {
+  "sequence_id": 3215335148,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 16076
+ },
+ "jacket": {
+  "sequence_id": 4210266454,
+  "participant_id": 62590,
+  "frames": 16,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 14033
+ },
+ "jeans": {
+  "sequence_id": 1189966296,
+  "participant_id": 4718,
+  "frames": 32,
+  "class_median_frames": 30.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 27464
+ },
+ "jump": {
+  "sequence_id": 1474330956,
+  "participant_id": 25571,
+  "frames": 14,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 12549
+ },
+ "kiss": {
+  "sequence_id": 710275541,
+  "participant_id": 4718,
+  "frames": 16,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 20,
+  "model_prob": null,
+  "bytes": 14252
+ },
+ "kitty": {
+  "sequence_id": 3889579452,
+  "participant_id": 61333,
+  "frames": 32,
+  "class_median_frames": 30.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 27711
+ },
+ "lamp": {
+  "sequence_id": 2834555717,
+  "participant_id": 55372,
+  "frames": 22,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 28,
+  "model_prob": null,
+  "bytes": 19644
+ },
+ "later": {
+  "sequence_id": 1623473625,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 16021
+ },
+ "like": {
+  "sequence_id": 2201107578,
+  "participant_id": 18796,
+  "frames": 10,
+  "class_median_frames": 14.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 8989
+ },
+ "lion": {
+  "sequence_id": 15906253,
+  "participant_id": 37055,
+  "frames": 17,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 9,
+  "model_prob": null,
+  "bytes": 15183
+ },
+ "lips": {
+  "sequence_id": 1222872309,
+  "participant_id": 2044,
+  "frames": 23,
+  "class_median_frames": 28.0,
+  "two_handed": false,
+  "candidates": 46,
+  "model_prob": null,
+  "bytes": 20479
+ },
+ "listen": {
+  "sequence_id": 2575203118,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 56,
+  "model_prob": null,
+  "bytes": 25768
+ },
+ "look": {
+  "sequence_id": 1968451845,
+  "participant_id": 62590,
+  "frames": 17,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 15183
+ },
+ "loud": {
+  "sequence_id": 2917748700,
+  "participant_id": 53618,
+  "frames": 22,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 19584
+ },
+ "mad": {
+  "sequence_id": 2284406727,
+  "participant_id": 26734,
+  "frames": 20,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 34,
+  "model_prob": null,
+  "bytes": 17820
+ },
+ "make": {
+  "sequence_id": 4014366571,
+  "participant_id": 62590,
+  "frames": 16,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 14311
+ },
+ "man": {
+  "sequence_id": 3080549938,
+  "participant_id": 32319,
+  "frames": 21,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 9,
+  "model_prob": null,
+  "bytes": 18812
+ },
+ "many": {
+  "sequence_id": 1231871547,
+  "participant_id": 55372,
+  "frames": 13,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 11667
+ },
+ "milk": {
+  "sequence_id": 4292075514,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 43,
+  "model_prob": null,
+  "bytes": 16107
+ },
+ "minemy": {
+  "sequence_id": 2170807864,
+  "participant_id": 2044,
+  "frames": 15,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 71,
+  "model_prob": null,
+  "bytes": 13428
+ },
+ "mitten": {
+  "sequence_id": 1365404163,
+  "participant_id": 62590,
+  "frames": 30,
+  "class_median_frames": 36.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 26706
+ },
+ "mom": {
+  "sequence_id": 4151698534,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 43,
+  "model_prob": null,
+  "bytes": 16019
+ },
+ "moon": {
+  "sequence_id": 4064390778,
+  "participant_id": 26734,
+  "frames": 25,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 22319
+ },
+ "morning": {
+  "sequence_id": 3123666613,
+  "participant_id": 2044,
+  "frames": 15,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 13425
+ },
+ "mouse": {
+  "sequence_id": 2912644888,
+  "participant_id": 26734,
+  "frames": 22,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 46,
+  "model_prob": null,
+  "bytes": 19598
+ },
+ "mouth": {
+  "sequence_id": 1662896488,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 28,
+  "model_prob": null,
+  "bytes": 17721
+ },
+ "nap": {
+  "sequence_id": 732662428,
+  "participant_id": 25571,
+  "frames": 27,
+  "class_median_frames": 31.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 23630
+ },
+ "napkin": {
+  "sequence_id": 213712177,
+  "participant_id": 26734,
+  "frames": 32,
+  "class_median_frames": 23.5,
+  "two_handed": false,
+  "candidates": 31,
+  "model_prob": null,
+  "bytes": 28379
+ },
+ "night": {
+  "sequence_id": 74346696,
+  "participant_id": 55372,
+  "frames": 24,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 21115
+ },
+ "no": {
+  "sequence_id": 594634446,
+  "participant_id": 62590,
+  "frames": 17,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 30,
+  "model_prob": null,
+  "bytes": 15151
+ },
+ "noisy": {
+  "sequence_id": 2431328901,
+  "participant_id": 18796,
+  "frames": 15,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 13075
+ },
+ "nose": {
+  "sequence_id": 4056115551,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 37,
+  "model_prob": null,
+  "bytes": 23929
+ },
+ "not": {
+  "sequence_id": 654759597,
+  "participant_id": 53618,
+  "frames": 12,
+  "class_median_frames": 13.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 10725
+ },
+ "now": {
+  "sequence_id": 73214968,
+  "participant_id": 36257,
+  "frames": 20,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 17597
+ },
+ "nuts": {
+  "sequence_id": 3792827453,
+  "participant_id": 29302,
+  "frames": 23,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 20157
+ },
+ "old": {
+  "sequence_id": 1502122024,
+  "participant_id": 62590,
+  "frames": 16,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 13952
+ },
+ "on": {
+  "sequence_id": 1928705710,
+  "participant_id": 62590,
+  "frames": 12,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 10742
+ },
+ "open": {
+  "sequence_id": 2331015919,
+  "participant_id": 36257,
+  "frames": 23,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 20210
+ },
+ "orange": {
+  "sequence_id": 2511352813,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 49,
+  "model_prob": null,
+  "bytes": 25701
+ },
+ "outside": {
+  "sequence_id": 3412463361,
+  "participant_id": 26734,
+  "frames": 26,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 23029
+ },
+ "owie": {
+  "sequence_id": 2726328732,
+  "participant_id": 62590,
+  "frames": 17,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 15172
+ },
+ "owl": {
+  "sequence_id": 489358977,
+  "participant_id": 62590,
+  "frames": 25,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 54,
+  "model_prob": null,
+  "bytes": 22122
+ },
+ "pajamas": {
+  "sequence_id": 1809269714,
+  "participant_id": 26734,
+  "frames": 28,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 24291
+ },
+ "pen": {
+  "sequence_id": 1163184362,
+  "participant_id": 32319,
+  "frames": 29,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 25811
+ },
+ "pencil": {
+  "sequence_id": 80071249,
+  "participant_id": 28656,
+  "frames": 19,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 16918
+ },
+ "penny": {
+  "sequence_id": 3724186488,
+  "participant_id": 26734,
+  "frames": 21,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 31,
+  "model_prob": null,
+  "bytes": 18663
+ },
+ "person": {
+  "sequence_id": 1364891134,
+  "participant_id": 53618,
+  "frames": 18,
+  "class_median_frames": 15.5,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 16079
+ },
+ "pig": {
+  "sequence_id": 1507197029,
+  "participant_id": 26734,
+  "frames": 23,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 34,
+  "model_prob": null,
+  "bytes": 20294
+ },
+ "pizza": {
+  "sequence_id": 3013129806,
+  "participant_id": 37055,
+  "frames": 25,
+  "class_median_frames": 21.5,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 22208
+ },
+ "please": {
+  "sequence_id": 1023256181,
+  "participant_id": 62590,
+  "frames": 24,
+  "class_median_frames": 30.0,
+  "two_handed": false,
+  "candidates": 40,
+  "model_prob": null,
+  "bytes": 21355
+ },
+ "police": {
+  "sequence_id": 3462242561,
+  "participant_id": 2044,
+  "frames": 22,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 58,
+  "model_prob": null,
+  "bytes": 19527
+ },
+ "pool": {
+  "sequence_id": 967694571,
+  "participant_id": 28656,
+  "frames": 4,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 89,
+  "model_prob": null,
+  "bytes": 3691
+ },
+ "potty": {
+  "sequence_id": 2331180698,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 16031
+ },
+ "pretend": {
+  "sequence_id": 2451339196,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 25712
+ },
+ "pretty": {
+  "sequence_id": 1965816691,
+  "participant_id": 61333,
+  "frames": 27,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 23913
+ },
+ "puppy": {
+  "sequence_id": 4242376946,
+  "participant_id": 62590,
+  "frames": 29,
+  "class_median_frames": 31.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 25802
+ },
+ "puzzle": {
+  "sequence_id": 3970575585,
+  "participant_id": 36257,
+  "frames": 21,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 18753
+ },
+ "quiet": {
+  "sequence_id": 3063459700,
+  "participant_id": 62590,
+  "frames": 11,
+  "class_median_frames": 12.5,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 9855
+ },
+ "radio": {
+  "sequence_id": 1575147235,
+  "participant_id": 62590,
+  "frames": 19,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 40,
+  "model_prob": null,
+  "bytes": 16833
+ },
+ "rain": {
+  "sequence_id": 2948210467,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 16067
+ },
+ "read": {
+  "sequence_id": 3179722836,
+  "participant_id": 16069,
+  "frames": 17,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 6,
+  "model_prob": null,
+  "bytes": 15118
+ },
+ "red": {
+  "sequence_id": 1139095422,
+  "participant_id": 53618,
+  "frames": 14,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 38,
+  "model_prob": null,
+  "bytes": 12375
+ },
+ "refrigerator": {
+  "sequence_id": 2598410406,
+  "participant_id": 26734,
+  "frames": 30,
+  "class_median_frames": 33.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 26684
+ },
+ "ride": {
+  "sequence_id": 3394498692,
+  "participant_id": 32319,
+  "frames": 14,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 12516
+ },
+ "room": {
+  "sequence_id": 1104093294,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 16037
+ },
+ "sad": {
+  "sequence_id": 1720005367,
+  "participant_id": 2044,
+  "frames": 23,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 40,
+  "model_prob": null,
+  "bytes": 20427
+ },
+ "same": {
+  "sequence_id": 433416233,
+  "participant_id": 28656,
+  "frames": 21,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 18711
+ },
+ "say": {
+  "sequence_id": 3608613451,
+  "participant_id": 26734,
+  "frames": 19,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 16929
+ },
+ "scissors": {
+  "sequence_id": 2639532980,
+  "participant_id": 2044,
+  "frames": 15,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 13377
+ },
+ "see": {
+  "sequence_id": 2387324210,
+  "participant_id": 2044,
+  "frames": 14,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 12540
+ },
+ "shhh": {
+  "sequence_id": 2617699132,
+  "participant_id": 26734,
+  "frames": 28,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 69,
+  "model_prob": null,
+  "bytes": 24856
+ },
+ "shirt": {
+  "sequence_id": 793313780,
+  "participant_id": 62590,
+  "frames": 22,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 19482
+ },
+ "shoe": {
+  "sequence_id": 1360079411,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 19.5,
+  "two_handed": false,
+  "candidates": 18,
+  "model_prob": null,
+  "bytes": 16061
+ },
+ "shower": {
+  "sequence_id": 242662628,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 20,
+  "model_prob": null,
+  "bytes": 25622
+ },
+ "sick": {
+  "sequence_id": 4286988569,
+  "participant_id": 26734,
+  "frames": 23,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 42,
+  "model_prob": null,
+  "bytes": 20203
+ },
+ "sleep": {
+  "sequence_id": 75792430,
+  "participant_id": 25571,
+  "frames": 20,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 17662
+ },
+ "sleepy": {
+  "sequence_id": 1794258113,
+  "participant_id": 30680,
+  "frames": 28,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 14,
+  "model_prob": null,
+  "bytes": 24851
+ },
+ "smile": {
+  "sequence_id": 2447997240,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 16008
+ },
+ "snack": {
+  "sequence_id": 3072776796,
+  "participant_id": 37055,
+  "frames": 31,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 28,
+  "model_prob": null,
+  "bytes": 27528
+ },
+ "snow": {
+  "sequence_id": 4273710331,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 31,
+  "model_prob": null,
+  "bytes": 17851
+ },
+ "stairs": {
+  "sequence_id": 801999304,
+  "participant_id": 26734,
+  "frames": 31,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 34,
+  "model_prob": null,
+  "bytes": 27539
+ },
+ "stay": {
+  "sequence_id": 3198052331,
+  "participant_id": 53618,
+  "frames": 17,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 14868
+ },
+ "sticky": {
+  "sequence_id": 3930815875,
+  "participant_id": 53618,
+  "frames": 17,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 21,
+  "model_prob": null,
+  "bytes": 15203
+ },
+ "store": {
+  "sequence_id": 2465521193,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 22.5,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 24052
+ },
+ "story": {
+  "sequence_id": 381942680,
+  "participant_id": 53618,
+  "frames": 32,
+  "class_median_frames": 27.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 28159
+ },
+ "stuck": {
+  "sequence_id": 2425348014,
+  "participant_id": 53618,
+  "frames": 17,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 43,
+  "model_prob": null,
+  "bytes": 14902
+ },
+ "sun": {
+  "sequence_id": 2591428660,
+  "participant_id": 26734,
+  "frames": 28,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 28,
+  "model_prob": null,
+  "bytes": 24699
+ },
+ "table": {
+  "sequence_id": 3356299598,
+  "participant_id": 62590,
+  "frames": 23,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 12,
+  "model_prob": null,
+  "bytes": 20066
+ },
+ "talk": {
+  "sequence_id": 1504072784,
+  "participant_id": 62590,
+  "frames": 17,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 41,
+  "model_prob": null,
+  "bytes": 15185
+ },
+ "taste": {
+  "sequence_id": 2667667310,
+  "participant_id": 2044,
+  "frames": 19,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 50,
+  "model_prob": null,
+  "bytes": 16949
+ },
+ "thankyou": {
+  "sequence_id": 2299815222,
+  "participant_id": 37055,
+  "frames": 16,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 14319
+ },
+ "that": {
+  "sequence_id": 227917320,
+  "participant_id": 36257,
+  "frames": 15,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 13532
+ },
+ "there": {
+  "sequence_id": 1174858293,
+  "participant_id": 62590,
+  "frames": 13,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 11631
+ },
+ "think": {
+  "sequence_id": 3490294489,
+  "participant_id": 26734,
+  "frames": 25,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 36,
+  "model_prob": null,
+  "bytes": 22122
+ },
+ "thirsty": {
+  "sequence_id": 1669800251,
+  "participant_id": 62590,
+  "frames": 20,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 32,
+  "model_prob": null,
+  "bytes": 17594
+ },
+ "tiger": {
+  "sequence_id": 2446069313,
+  "participant_id": 37055,
+  "frames": 30,
+  "class_median_frames": 24.5,
+  "two_handed": false,
+  "candidates": 25,
+  "model_prob": null,
+  "bytes": 26601
+ },
+ "time": {
+  "sequence_id": 913588905,
+  "participant_id": 32319,
+  "frames": 20,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 17803
+ },
+ "tomorrow": {
+  "sequence_id": 1860175916,
+  "participant_id": 26734,
+  "frames": 27,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 11,
+  "model_prob": null,
+  "bytes": 23706
+ },
+ "tongue": {
+  "sequence_id": 3902780977,
+  "participant_id": 37055,
+  "frames": 15,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 35,
+  "model_prob": null,
+  "bytes": 13419
+ },
+ "tooth": {
+  "sequence_id": 3743878769,
+  "participant_id": 62590,
+  "frames": 24,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 37,
+  "model_prob": null,
+  "bytes": 21191
+ },
+ "toothbrush": {
+  "sequence_id": 3717913377,
+  "participant_id": 26734,
+  "frames": 30,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 26621
+ },
+ "touch": {
+  "sequence_id": 3201718488,
+  "participant_id": 4718,
+  "frames": 15,
+  "class_median_frames": 20.0,
+  "two_handed": false,
+  "candidates": 27,
+  "model_prob": null,
+  "bytes": 13405
+ },
+ "toy": {
+  "sequence_id": 2301861366,
+  "participant_id": 2044,
+  "frames": 20,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 29,
+  "model_prob": null,
+  "bytes": 17833
+ },
+ "tree": {
+  "sequence_id": 2765100789,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 19,
+  "model_prob": null,
+  "bytes": 15969
+ },
+ "uncle": {
+  "sequence_id": 2086688743,
+  "participant_id": 26734,
+  "frames": 29,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 37,
+  "model_prob": null,
+  "bytes": 25805
+ },
+ "underwear": {
+  "sequence_id": 1921793338,
+  "participant_id": 28656,
+  "frames": 25,
+  "class_median_frames": 25.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 21977
+ },
+ "up": {
+  "sequence_id": 64792454,
+  "participant_id": 4718,
+  "frames": 15,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 31,
+  "model_prob": null,
+  "bytes": 13422
+ },
+ "vacuum": {
+  "sequence_id": 3976689552,
+  "participant_id": 53618,
+  "frames": 11,
+  "class_median_frames": 26.0,
+  "two_handed": false,
+  "candidates": 46,
+  "model_prob": null,
+  "bytes": 9575
+ },
+ "wait": {
+  "sequence_id": 4176704041,
+  "participant_id": 62590,
+  "frames": 19,
+  "class_median_frames": 23.5,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 16946
+ },
+ "wake": {
+  "sequence_id": 1786214426,
+  "participant_id": 2044,
+  "frames": 16,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 29,
+  "model_prob": null,
+  "bytes": 14273
+ },
+ "water": {
+  "sequence_id": 1490026000,
+  "participant_id": 62590,
+  "frames": 24,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 60,
+  "model_prob": null,
+  "bytes": 21309
+ },
+ "wet": {
+  "sequence_id": 3269494715,
+  "participant_id": 26734,
+  "frames": 10,
+  "class_median_frames": 13.0,
+  "two_handed": false,
+  "candidates": 16,
+  "model_prob": null,
+  "bytes": 8990
+ },
+ "weus": {
+  "sequence_id": 1356698645,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 17,
+  "model_prob": null,
+  "bytes": 15894
+ },
+ "where": {
+  "sequence_id": 2240428197,
+  "participant_id": 27610,
+  "frames": 20,
+  "class_median_frames": 21.0,
+  "two_handed": false,
+  "candidates": 26,
+  "model_prob": null,
+  "bytes": 17844
+ },
+ "white": {
+  "sequence_id": 798268502,
+  "participant_id": 62590,
+  "frames": 15,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 33,
+  "model_prob": null,
+  "bytes": 13306
+ },
+ "who": {
+  "sequence_id": 1328679973,
+  "participant_id": 2044,
+  "frames": 19,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 67,
+  "model_prob": null,
+  "bytes": 16937
+ },
+ "why": {
+  "sequence_id": 1869169414,
+  "participant_id": 26734,
+  "frames": 20,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 22,
+  "model_prob": null,
+  "bytes": 17810
+ },
+ "will": {
+  "sequence_id": 2001631188,
+  "participant_id": 62590,
+  "frames": 13,
+  "class_median_frames": 16.0,
+  "two_handed": false,
+  "candidates": 13,
+  "model_prob": null,
+  "bytes": 11647
+ },
+ "wolf": {
+  "sequence_id": 2890209254,
+  "participant_id": 18796,
+  "frames": 17,
+  "class_median_frames": 19.0,
+  "two_handed": false,
+  "candidates": 23,
+  "model_prob": null,
+  "bytes": 15158
+ },
+ "yellow": {
+  "sequence_id": 267426751,
+  "participant_id": 62590,
+  "frames": 19,
+  "class_median_frames": 24.0,
+  "two_handed": false,
+  "candidates": 21,
+  "model_prob": null,
+  "bytes": 16604
+ },
+ "yes": {
+  "sequence_id": 1823101043,
+  "participant_id": 62590,
+  "frames": 18,
+  "class_median_frames": 22.0,
+  "two_handed": false,
+  "candidates": 24,
+  "model_prob": null,
+  "bytes": 16077
+ },
+ "yesterday": {
+  "sequence_id": 1617979598,
+  "participant_id": 62590,
+  "frames": 19,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 38,
+  "model_prob": null,
+  "bytes": 16927
+ },
+ "yourself": {
+  "sequence_id": 2297598458,
+  "participant_id": 37779,
+  "frames": 15,
+  "class_median_frames": 18.0,
+  "two_handed": false,
+  "candidates": 15,
+  "model_prob": null,
+  "bytes": 13461
+ },
+ "yucky": {
+  "sequence_id": 3008165803,
+  "participant_id": 27610,
+  "frames": 23,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 31,
+  "model_prob": null,
+  "bytes": 20454
+ },
+ "zebra": {
+  "sequence_id": 766314171,
+  "participant_id": 37779,
+  "frames": 17,
+  "class_median_frames": 23.0,
+  "two_handed": false,
+  "candidates": 30,
+  "model_prob": null,
+  "bytes": 15006
+ },
+ "zipper": {
+  "sequence_id": 2697925495,
+  "participant_id": 25571,
+  "frames": 12,
+  "class_median_frames": 17.0,
+  "two_handed": false,
+  "candidates": 10,
+  "model_prob": null,
+  "bytes": 10612
+ }
+}
